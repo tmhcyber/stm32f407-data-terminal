@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 156" width="1120" height="156" role="img" aria-label="STM32F407 多总线数据采集与诊断终端">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B2239"/>
+      <stop offset="55%" stop-color="#0F3A5D"/>
+      <stop offset="100%" stop-color="#0C4A6E"/>
+    </linearGradient>
+    <linearGradient id="topStripe" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#7DD3FC"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="1118" height="154" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="1" y="1" width="1118" height="154" rx="12" fill="url(#bgGrad)"/>
+    <rect x="0" y="0" width="1120" height="4.5" fill="url(#topStripe)"/>
+
+    <!-- Subtle right-side grid & logic analyzer waveform accents -->
+    <g opacity="0.13" stroke="#7DD3FC" stroke-width="1">
+      <line x1="760" y1="22" x2="1092" y2="22"/>
+      <line x1="760" y1="56" x2="1092" y2="56"/>
+      <line x1="760" y1="90" x2="1092" y2="90"/>
+      <line x1="760" y1="124" x2="1092" y2="124"/>
+      <line x1="820" y1="16" x2="820" y2="140"/>
+      <line x1="900" y1="16" x2="900" y2="140"/>
+      <line x1="980" y1="16" x2="980" y2="140"/>
+      <line x1="1060" y1="16" x2="1060" y2="140"/>
+    </g>
+
+    <!-- Channel labels -->
+    <g font-family="Consolas, 'Cascadia Mono', monospace" font-size="10" fill="#7DD3FC" opacity="0.58">
+      <text x="734" y="47" text-anchor="end">PA3 RX</text>
+      <text x="734" y="81" text-anchor="end">PA2 TX</text>
+      <text x="734" y="115" text-anchor="end">PC0 DE</text>
+    </g>
+
+    <!-- Waveform RX -->
+    <polyline fill="none" stroke="#7DD3FC" stroke-opacity="0.34" stroke-width="1.8"
+      points="746,48 766,48 766,34 780,34 780,48 790,48 790,34 804,34 804,48 814,48 814,34 824,34 824,48 836,48 836,34 848,34 848,48 860,48 860,34 872,34 872,48 1092,48"/>
+
+    <!-- Waveform TX -->
+    <polyline fill="none" stroke="#38BDF8" stroke-opacity="0.46" stroke-width="1.8"
+      points="746,82 886,82 886,68 898,68 898,82 908,82 908,68 920,68 920,82 930,82 930,68 944,68 944,82 954,82 954,68 968,68 968,82 978,82 978,68 992,68 992,82 1004,82 1004,68 1018,68 1018,82 1092,82"/>
+
+    <!-- Waveform DE -->
+    <polyline fill="none" stroke="#BAE6FD" stroke-opacity="0.56" stroke-width="2"
+      points="746,116 878,116 878,100 1026,100 1026,116 1092,116"/>
+
+    <!-- Timing marker -->
+    <line x1="1018" y1="24" x2="1018" y2="128" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.1" stroke-dasharray="3,3"/>
+    <line x1="1026" y1="24" x2="1026" y2="128" stroke="#7DD3FC" stroke-opacity="0.45" stroke-width="1.1" stroke-dasharray="3,3"/>
+    <text x="1022" y="140" text-anchor="middle" font-family="Consolas, monospace" font-size="10" fill="#BAE6FD" opacity="0.72">6.02–6.14 us</text>
+  </g>
+
+  <rect x="1" y="1" width="1118" height="154" rx="12" fill="none" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1.5"/>
+
+  <!-- Left typography -->
+  <text x="36" y="36" font-family="Consolas, 'Cascadia Mono', monospace" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#7DD3FC">STM32F407ZG · CORTEX-M4 · EMBEDDED FIRMWARE</text>
+  <text x="36" y="72" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="27" font-weight="700" fill="#FFFFFF">STM32F407 多总线数据采集与诊断终端</text>
+  <text x="36" y="99" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="13.5" fill="#CBD5E1">Modbus RTU · RS485 半双工 · 经典 CAN · FreeRTOS V11.1.0 · Fault / IWDG</text>
+
+  <!-- Tech pills -->
+  <g font-family="Consolas, 'Cascadia Mono', monospace" font-size="11.5" font-weight="700" fill="#E0F2FE" text-anchor="middle">
+    <rect x="36" y="114" width="134" height="24" rx="12" fill="#0369A1" fill-opacity="0.45" stroke="#38BDF8" stroke-opacity="0.42"/>
+    <text x="103" y="130">C99 / STM32 HAL</text>
+
+    <rect x="180" y="114" width="146" height="24" rx="12" fill="#0369A1" fill-opacity="0.45" stroke="#38BDF8" stroke-opacity="0.42"/>
+    <text x="253" y="130">115200 8E1 · 8 MS/s</text>
+
+    <rect x="336" y="114" width="122" height="24" rx="12" fill="#0369A1" fill-opacity="0.45" stroke="#38BDF8" stroke-opacity="0.42"/>
+    <text x="397" y="130">CAN 500 kbit/s</text>
+
+    <rect x="468" y="114" width="186" height="24" rx="12" fill="#0369A1" fill-opacity="0.45" stroke="#38BDF8" stroke-opacity="0.42"/>
+    <text x="561" y="130">Bare-Metal &amp; 4-Task RTOS</text>
+  </g>
+</svg>
